@@ -9,4 +9,4 @@ resources:
 images:
 - name: image_name
   newName: ghcr.io/scubbo/blog-content
-  newTag: 8c8c55997383af61f3952e053a52442eb46b4c5a
+  newTag: b47960ae3c566c5e8e03df0e5bb5caf2f06f60a4
